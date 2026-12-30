@@ -1,16 +1,17 @@
 {
-  "name": "lua",
+  "name": "masterahsan-lua",
   "main": "worker.mjs",
   "compatibility_date": "2026-10-19",
   "workers_dev": true,
   "preview_urls": false,
   "rules": [
     {
-      "type": "Text",
+      "type": "Data",
       "globs": [
         "**/*.lua"
       ],
       "fallthrough": true
     }
-  ]
+  ],
+  "account_id": "ddbce7896dfe0426106c131571ce1bed"
 }
